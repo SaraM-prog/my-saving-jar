@@ -1,0 +1,98 @@
+body{
+    background-color: #201820;
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+font-family: "Fondamento", cursive;
+    
+    text-align: center;
+}
+.mycover{
+width: 100%;
+height: 500px;
+object-fit: cover;
+border: 5px dashed black;
+
+}
+.head{
+    width: 100%;
+    height: 500px;
+    position: relative;
+}
+.a{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    text-decoration: none;
+    transform: translate(-50%,-50%);
+    padding: 12px;
+    font-size: 26px;
+}
+
+
+
+.fondamento-regular {
+  font-family: "Fondamento", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.fondamento-regular-italic {
+  font-family: "Fondamento", cursive;
+  font-weight: 400;
+  font-style: italic;
+}
+
+
+h1{
+    font-family: "Fondamento", cursive;
+    font-size: 35px;
+    color: rgb(10, 1, 20);
+    background-color: #a67ea7;
+}
+p{
+    background-color: #502A51;
+    font-size: 18px;
+    color: gray;
+}
+h2{background-color: #502A51;}
+
+.savings-box{
+    background-color:#7F2A53;
+    background-image:url(image/p1.jpg) ;
+    width: 300px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.amounts{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    width: 320px;
+    gap: 15px;
+    margin: 30px auto;
+}
+.amounts button {
+    background-color: #292630;
+    color: #c4a8ff;
+    border-radius: 12px;
+    border: 1px solid #8d70c7;
+    padding: 15px;
+    font-size: 18px;
+    cursor: pointer;
+
+}
+.amounts button:hover{
+    background-color: #8d70c7;
+    color: white;
+}
+
+.amounts button:disabled {
+    background-color: #b69aff;
+    color: #17151c;
+    border-color: #b69aff;
+    opacity: 1;
+    cursor: not-allowed;
+}
+
